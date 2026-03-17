@@ -32,6 +32,9 @@ Foi realizada uma análise exploratória dos dados com o objetivo de identificar
 
 Foi realizada a etapa de limpeza dos dados, na qual foi criada uma nova base tratada. Como melhoria, a variável de data foi convertida para o formato adequado, permitindo melhor organização e análise temporal. Ao final, a base de dados limpa foi exportada para um novo arquivo.
 
+----------------------------------------------------------------------------------------------------------------------------------------------
+<img width="952" height="964" alt="image" src="https://github.com/user-attachments/assets/9fadeb77-7398-458f-b741-26e3f2ac4ed8" />!
+
 
 
 
